@@ -1,0 +1,83 @@
+﻿LidarScape — Licence d'utilisation non commerciale / Non-commercial licence
+Copyright (c) 2026 betch130 (https://github.com/betch130/lidarscape). Tous droits réservés / All rights reserved.
+
+=====================================================================================================
+FRANÇAIS
+=====================================================================================================
+
+1. Licence accordée
+   Vous pouvez télécharger, installer et utiliser LidarScape gratuitement, sur autant d'ordinateurs que
+   vous le souhaitez, pour un usage NON COMMERCIAL : usage personnel, enseignement, recherche
+   académique, ou activité d'un organisme à but non lucratif.
+
+2. Usage commercial
+   Tout usage dans le cadre d'une activité commerciale (entreprise, prestation rémunérée, production de
+   livrables pour un client, intégration à un produit ou un service payant) demande une autorisation
+   écrite préalable de l'auteur. Pour la demander : https://github.com/betch130/lidarscape/issues
+
+3. Restrictions
+   Sauf accord écrit de l'auteur, vous ne pouvez pas : vendre, louer ou sous-licencier LidarScape ;
+   le redistribuer (partagez plutôt le lien de la page officielle) ; le modifier ; le décompiler ou
+   le désassembler, sauf dans la mesure où la loi applicable ou la licence d'un composant tiers
+   l'autorise (voir l'article 4).
+
+4. Composants tiers
+   LidarScape contient des bibliothèques libres (Qt / PySide6, VTK, PyVista, NumPy, laspy, pye57…),
+   chacune soumise à sa propre licence ; la liste et les textes sont dans THIRD_PARTY_NOTICES.txt et le
+   dossier « licenses ». Rien dans la présente licence ne limite les droits que vous donnent ces
+   licences. En particulier, Qt / PySide6 est distribué sous licence LGPL v3 : vous pouvez remplacer ses
+   bibliothèques dans le dossier d'installation par une version modifiée, et l'ingénierie inverse
+   nécessaire pour déboguer de telles modifications est permise.
+
+5. Absence de garantie
+   LidarScape est fourni « tel quel », sans aucune garantie, expresse ou implicite, notamment de
+   qualité, d'adéquation à un usage particulier ou d'absence d'erreurs. Vérifiez vos résultats avant
+   toute utilisation professionnelle ou réglementaire.
+
+6. Limitation de responsabilité
+   Dans toute la mesure permise par la loi, l'auteur ne pourra être tenu responsable d'aucun dommage
+   direct ou indirect (perte de données, de temps, de revenus…) résultant de l'utilisation ou de
+   l'impossibilité d'utiliser LidarScape.
+
+7. Fin de la licence
+   Cette licence prend fin automatiquement si vous n'en respectez pas les conditions ; vous devez alors
+   cesser d'utiliser LidarScape et en supprimer les copies.
+
+=====================================================================================================
+ENGLISH
+=====================================================================================================
+
+1. Grant
+   You may download, install and use LidarScape free of charge, on as many computers as you like, for
+   NON-COMMERCIAL purposes: personal use, teaching, academic research, or the activities of a
+   non-profit organisation.
+
+2. Commercial use
+   Any use as part of a commercial activity (a company, paid services, deliverables for a client,
+   integration into a paid product or service) requires the author's prior written permission.
+   To ask: https://github.com/betch130/lidarscape/issues
+
+3. Restrictions
+   Unless the author agrees in writing, you may not: sell, rent or sublicense LidarScape; redistribute
+   it (share the link to the official page instead); modify it; decompile or disassemble it, except to
+   the extent applicable law or a third-party component licence allows it (see section 4).
+
+4. Third-party components
+   LidarScape includes open-source libraries (Qt / PySide6, VTK, PyVista, NumPy, laspy, pye57…), each
+   under its own licence; the list and texts are in THIRD_PARTY_NOTICES.txt and the "licenses" folder.
+   Nothing in this licence limits the rights those licences give you. In particular, Qt / PySide6 is
+   distributed under the LGPL v3: you may replace its libraries in the installation folder with a
+   modified version, and reverse engineering needed to debug such modifications is permitted.
+
+5. No warranty
+   LidarScape is provided "as is", without warranty of any kind, express or implied, including fitness
+   for a particular purpose or freedom from errors. Check your results before any professional or
+   regulatory use.
+
+6. Limitation of liability
+   To the fullest extent permitted by law, the author shall not be liable for any direct or indirect
+   damage (loss of data, time, revenue…) arising from the use of, or inability to use, LidarScape.
+
+7. Termination
+   This licence ends automatically if you breach its terms; you must then stop using LidarScape and
+   delete all copies.
