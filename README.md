@@ -7,8 +7,8 @@ Visionneuse de nuages de points pour Windows et Linux, en français et en anglai
 
 ## Télécharger / Download
 
-- **Windows** : [LidarScape-1.1.0-win64-setup.exe](https://github.com/betch130/lidarscape/releases/latest/download/LidarScape-1.1.0-win64-setup.exe)
-- **Linux** : [LidarScape-1.1.0-x86_64.AppImage](https://github.com/betch130/lidarscape/releases/latest/download/LidarScape-1.1.0-x86_64.AppImage) (`chmod +x` puis lancer / then run)
+- **Windows** : [LidarScape-1.1.0-win64-setup.exe](https://github.com/betch130/lidarscape/releases/download/v1.1.0/LidarScape-1.1.0-win64-setup.exe)
+- **Linux** : [LidarScape-1.1.1-x86_64.AppImage](https://github.com/betch130/lidarscape/releases/latest/download/LidarScape-1.1.1-x86_64.AppImage) (`chmod +x` puis lancer / then run)
 
 ## Fonctions / Features
 
